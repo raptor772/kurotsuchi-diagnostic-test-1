@@ -3,19 +3,19 @@ loaderVersion = "[1,)"
 license = "MIT"
 
 [[mods]]
-modId = "tkdiag"
+modId = "tklevels"
 version = "1.0.0"
-displayName = "TK Damage Diagnostic"
-description = "Logs damage sources so we can identify Telekinetic Essence damage."
+displayName = "Telekinesis Levels"
+description = "Scales Telekinetic Essence damage with player level."
 
-[[dependencies.tkdiag]]
+[[dependencies.tklevels]]
 modId = "neoforge"
 type = "required"
 versionRange = "[21.1,)"
 ordering = "NONE"
 side = "BOTH"
 
-[[dependencies.tkdiag]]
+[[dependencies.tklevels]]
 modId = "minecraft"
 type = "required"
 versionRange = "[1.21.1,1.22)"
